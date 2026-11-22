@@ -1,0 +1,775 @@
+{
+  "version": 1,
+  "updated": "2026-11-23",
+  "styles": [
+    {
+      "id": "minimalis",
+      "nama": "Minimalis",
+      "ringkas": "Bersih, banyak ruang kosong, satu warna aksen. Fokus ke isi dan tindakan utama.",
+      "kata_kunci": [
+        "minimal",
+        "minimalis",
+        "clean",
+        "bersih",
+        "simple",
+        "sederhana",
+        "elegan",
+        "profesional",
+        "dashboard",
+        "admin",
+        "produktivitas",
+        "saas",
+        "kasir",
+        "absensi",
+        "internal"
+      ],
+      "cocok": [
+        "dashboard & admin panel",
+        "aplikasi kerja harian (kasir, absensi, inventaris)",
+        "SaaS dan produktivitas",
+        "portofolio profesional"
+      ],
+      "hindari": [
+        "landing promo yang butuh energi tinggi",
+        "produk anak-anak atau hiburan"
+      ],
+      "ciri": [
+        "latar netral (putih/abu sangat muda atau hitam pekat)",
+        "satu warna aksen untuk aksi utama",
+        "garis tipis 1px, bayangan sangat halus",
+        "tipografi tegas sebagai hierarki utama",
+        "ikon garis sederhana"
+      ],
+      "warna": "Netral (zinc/slate) + 1 aksen (violet, biru, atau hijau).",
+      "tipografi": "Sans-serif modern: Inter, Geist, Plus Jakarta Sans. Judul semibold, isi regular.",
+      "animasi": "Halus dan cepat: fade/slide 4–8px, 150–250ms. Tanpa bounce.",
+      "contoh": [
+        {
+          "nama": "Linear",
+          "url": "https://linear.app",
+          "catatan": "SaaS minimalis dengan hierarki tipografi kuat"
+        },
+        {
+          "nama": "Vercel",
+          "url": "https://vercel.com",
+          "catatan": "Hitam-putih, aksen minim, banyak ruang"
+        },
+        {
+          "nama": "Notion",
+          "url": "https://www.notion.com",
+          "catatan": "Produktivitas, ilustrasi tipis, UI tenang"
+        }
+      ],
+      "galeri": [
+        {
+          "nama": "Minimal Gallery",
+          "url": "https://minimal.gallery"
+        },
+        {
+          "nama": "Dribbble: minimal dashboard",
+          "url": "https://dribbble.com/search/minimal-dashboard"
+        }
+      ],
+      "gambar": [],
+      "cara_bangun": {
+        "monorepo": "Next.js + Tailwind v4 + shadcn/ui dengan palet netral; token di @theme; animasi Motion (fade/slide kecil).",
+        "appscript": "Tailwind + Flowbite/HyperUI; transisi CSS 150–250ms; Motion `animate` bila perlu."
+      },
+      "pustaka": [
+        {
+          "nama": "shadcn/ui",
+          "url": "https://ui.shadcn.com",
+          "catatan": "Komponen React + Tailwind yang bisa diubah sendiri"
+        },
+        {
+          "nama": "shadcn/ui Blocks",
+          "url": "https://ui.shadcn.com/blocks",
+          "catatan": "Dashboard, login, sidebar siap pakai"
+        },
+        {
+          "nama": "Motion",
+          "url": "https://motion.dev",
+          "catatan": "Animasi React (dulu Framer Motion) dan JS biasa"
+        },
+        {
+          "nama": "Flowbite",
+          "url": "https://flowbite.com",
+          "catatan": "Komponen Tailwind tanpa React (cocok untuk Apps Script)"
+        }
+      ]
+    },
+    {
+      "id": "brutalism",
+      "nama": "Brutalism",
+      "ringkas": "Mentah dan berani: tipografi besar, grid kasar, warna kontras, sengaja 'apa adanya'.",
+      "kata_kunci": [
+        "brutal",
+        "brutalism",
+        "brutalist",
+        "raw",
+        "berani",
+        "eksperimental",
+        "unik",
+        "beda",
+        "seni",
+        "komunitas",
+        "portfolio",
+        "kreatif",
+        "zine"
+      ],
+      "cocok": [
+        "portofolio kreatif & studio desain",
+        "komunitas, event, dan zine",
+        "brand yang ingin tampil beda"
+      ],
+      "hindari": [
+        "aplikasi kerja dengan banyak form",
+        "layanan yang butuh kesan sangat tepercaya (bank, klinik)"
+      ],
+      "ciri": [
+        "tipografi sangat besar dan rapat",
+        "border tebal, tanpa radius",
+        "warna kontras tinggi atau hitam-putih murni",
+        "grid terlihat, elemen sengaja tidak rata",
+        "link dan tombol polos"
+      ],
+      "warna": "Hitam-putih murni + 1 warna mencolok (merah, kuning, biru elektrik).",
+      "tipografi": "Grotesk/monospace besar: Space Grotesk, JetBrains Mono, Archivo Black.",
+      "animasi": "Minim atau patah-patah (step); hover langsung berganti warna tanpa transisi.",
+      "contoh": [
+        {
+          "nama": "Brutalist Websites",
+          "url": "https://brutalistwebsites.com",
+          "catatan": "Kumpulan situs brutalist asli"
+        }
+      ],
+      "galeri": [
+        {
+          "nama": "Dribbble: brutalist website",
+          "url": "https://dribbble.com/search/brutalist-website"
+        }
+      ],
+      "gambar": [],
+      "cara_bangun": {
+        "monorepo": "Tailwind tanpa radius, border tebal, font grotesk via next/font; animasi minimal (steps()).",
+        "appscript": "Tailwind + CSS murni; hover tanpa transisi."
+      },
+      "pustaka": [
+        {
+          "nama": "HyperUI",
+          "url": "https://www.hyperui.dev",
+          "catatan": "Potongan HTML Tailwind siap salin"
+        }
+      ]
+    },
+    {
+      "id": "neo-brutalism",
+      "nama": "Neo-brutalism",
+      "ringkas": "Versi ramah dari brutalism: kotak berwarna cerah, border hitam tebal, bayangan keras.",
+      "kata_kunci": [
+        "neo",
+        "neobrutalism",
+        "neubrutalism",
+        "neo-brutalism",
+        "playful",
+        "ceria",
+        "fun",
+        "startup",
+        "kreator",
+        "produk digital",
+        "toko",
+        "landing",
+        "muda",
+        "gen z"
+      ],
+      "cocok": [
+        "landing page produk digital & kreator",
+        "startup dan aplikasi untuk anak muda",
+        "toko online yang ingin menonjol"
+      ],
+      "hindari": [
+        "dashboard padat data",
+        "instansi formal"
+      ],
+      "ciri": [
+        "border hitam 2–3px di setiap kartu",
+        "bayangan keras offset (4px 4px 0 #000)",
+        "warna pastel/cerah blok",
+        "tombol besar dengan efek tekan",
+        "tipografi bold"
+      ],
+      "warna": "Pastel cerah (kuning, pink, hijau mint, biru muda) + hitam untuk garis.",
+      "tipografi": "Sans tebal: Space Grotesk, Lexend, DM Sans Bold.",
+      "animasi": "Tombol 'tertekan' (translate 2–4px saat klik), hover menggeser bayangan. 100–150ms.",
+      "contoh": [
+        {
+          "nama": "Gumroad",
+          "url": "https://gumroad.com",
+          "catatan": "Toko kreator dengan gaya neo-brutalism"
+        },
+        {
+          "nama": "neobrutalism.dev",
+          "url": "https://www.neobrutalism.dev",
+          "catatan": "Komponen siap pakai bergaya neo-brutalism"
+        }
+      ],
+      "galeri": [
+        {
+          "nama": "Dribbble: neubrutalism",
+          "url": "https://dribbble.com/search/neubrutalism"
+        }
+      ],
+      "gambar": [],
+      "cara_bangun": {
+        "monorepo": "shadcn/ui gaya neobrutalism.dev; tombol tertekan dengan Motion whileTap.",
+        "appscript": "Tailwind class border-2 + shadow keras; efek tekan dengan CSS :active atau Motion `press`."
+      },
+      "pustaka": [
+        {
+          "nama": "neobrutalism.dev",
+          "url": "https://www.neobrutalism.dev",
+          "catatan": "Komponen shadcn bergaya neo-brutalism"
+        },
+        {
+          "nama": "Motion",
+          "url": "https://motion.dev",
+          "catatan": "Animasi React (dulu Framer Motion) dan JS biasa"
+        },
+        {
+          "nama": "daisyUI",
+          "url": "https://daisyui.com",
+          "catatan": "Komponen Tailwind berbasis class"
+        }
+      ]
+    },
+    {
+      "id": "bento",
+      "nama": "Bento grid",
+      "ringkas": "Konten dibagi ke kotak-kotak berbeda ukuran seperti kotak bento; rapi dan mudah dipindai.",
+      "kata_kunci": [
+        "bento",
+        "grid",
+        "kartu",
+        "card",
+        "ringkasan",
+        "overview",
+        "fitur",
+        "landing",
+        "dashboard",
+        "statistik",
+        "profil",
+        "showcase"
+      ],
+      "cocok": [
+        "halaman fitur produk",
+        "dashboard ringkasan / statistik",
+        "profil & link-in-bio",
+        "showcase portofolio"
+      ],
+      "hindari": [
+        "tabel data panjang",
+        "alur form bertahap"
+      ],
+      "ciri": [
+        "grid kartu dengan ukuran bervariasi (1×1, 2×1, 2×2)",
+        "radius besar 16–24px",
+        "tiap kartu satu pesan atau satu angka",
+        "jarak antar kartu seragam"
+      ],
+      "warna": "Latar netral, kartu putih atau abu sangat muda; aksen per kartu boleh berbeda tapi lembut.",
+      "tipografi": "Sans modern; angka besar untuk statistik (Inter, Geist).",
+      "animasi": "Kartu muncul bertahap (stagger 40–60ms), hover sedikit terangkat.",
+      "contoh": [
+        {
+          "nama": "Bento Grids",
+          "url": "https://bentogrids.com",
+          "catatan": "Kumpulan contoh bento grid dari situs nyata"
+        }
+      ],
+      "galeri": [
+        {
+          "nama": "Dribbble: bento grid",
+          "url": "https://dribbble.com/search/bento-grid"
+        }
+      ],
+      "gambar": [],
+      "cara_bangun": {
+        "monorepo": "CSS grid Tailwind (col-span/row-span); kartu muncul stagger dengan Motion; Magic UI Bento Grid sebagai inspirasi.",
+        "appscript": "Tailwind grid; Motion `stagger` + `inView` untuk muncul bertahap."
+      },
+      "pustaka": [
+        {
+          "nama": "Magic UI",
+          "url": "https://magicui.design",
+          "catatan": "Komponen animasi siap pakai untuk landing"
+        },
+        {
+          "nama": "Motion",
+          "url": "https://motion.dev",
+          "catatan": "Animasi React (dulu Framer Motion) dan JS biasa"
+        },
+        {
+          "nama": "Flowbite",
+          "url": "https://flowbite.com",
+          "catatan": "Komponen Tailwind tanpa React (cocok untuk Apps Script)"
+        }
+      ]
+    },
+    {
+      "id": "glassmorphism",
+      "nama": "Glassmorphism",
+      "ringkas": "Panel transparan seperti kaca buram di atas latar gradien berwarna.",
+      "kata_kunci": [
+        "glass",
+        "glassmorphism",
+        "kaca",
+        "blur",
+        "transparan",
+        "futuristik",
+        "modern",
+        "gradien",
+        "crypto",
+        "musik",
+        "cuaca",
+        "aplikasi mobile"
+      ],
+      "cocok": [
+        "aplikasi gaya hidup, musik, cuaca",
+        "landing produk teknologi",
+        "widget dan kartu sorotan"
+      ],
+      "hindari": [
+        "teks panjang dan tabel (kontras sering kurang)",
+        "perangkat lemah (blur berat)"
+      ],
+      "ciri": [
+        "backdrop-filter: blur pada panel",
+        "border tipis putih semi-transparan",
+        "latar gradien atau blob warna",
+        "radius besar"
+      ],
+      "warna": "Gradien ungu-biru-pink di latar; panel putih 10–20% opacity.",
+      "tipografi": "Sans bersih: Inter, Poppins; pastikan kontras cukup di atas kaca.",
+      "animasi": "Latar gradien bergerak pelan, panel fade + scale 0.98→1.",
+      "contoh": [
+        {
+          "nama": "CSS Glass",
+          "url": "https://css.glass",
+          "catatan": "Generator CSS glassmorphism"
+        }
+      ],
+      "galeri": [
+        {
+          "nama": "Dribbble: glassmorphism",
+          "url": "https://dribbble.com/search/glassmorphism"
+        }
+      ],
+      "gambar": [],
+      "cara_bangun": {
+        "monorepo": "Tailwind backdrop-blur + bg-white/10; latar gradien beranimasi pelan; batasi blur di HP.",
+        "appscript": "Tailwind backdrop-blur; uji di HP kelas menengah, kurangi blur bila berat."
+      },
+      "pustaka": [
+        {
+          "nama": "Aceternity UI",
+          "url": "https://ui.aceternity.com",
+          "catatan": "Efek dan komponen animasi modern"
+        },
+        {
+          "nama": "React Bits",
+          "url": "https://reactbits.dev",
+          "catatan": "Teks dan latar beranimasi"
+        }
+      ]
+    },
+    {
+      "id": "editorial",
+      "nama": "Editorial",
+      "ringkas": "Seperti majalah: tipografi serif besar, foto kuat, tata letak kolom.",
+      "kata_kunci": [
+        "editorial",
+        "majalah",
+        "magazine",
+        "blog",
+        "berita",
+        "artikel",
+        "konten",
+        "serif",
+        "cerita",
+        "brand",
+        "fashion",
+        "kuliner",
+        "pesantren",
+        "sekolah profil"
+      ],
+      "cocok": [
+        "blog, media, dan berita",
+        "profil lembaga/sekolah/pesantren",
+        "brand fashion, kuliner, wisata"
+      ],
+      "hindari": [
+        "aplikasi kerja dengan banyak aksi",
+        "dashboard"
+      ],
+      "ciri": [
+        "judul serif besar",
+        "foto penuh lebar",
+        "kolom teks nyaman dibaca (60–75 karakter)",
+        "garis pemisah tipis, nomor bab"
+      ],
+      "warna": "Krem/putih kertas + hitam tinta; aksen tunggal yang hangat.",
+      "tipografi": "Serif untuk judul (Playfair Display, Fraunces), sans untuk isi (Inter).",
+      "animasi": "Reveal saat scroll yang pelan (300–500ms), parallax ringan pada foto.",
+      "contoh": [
+        {
+          "nama": "Godly",
+          "url": "https://godly.website",
+          "catatan": "Galeri situs pilihan, banyak gaya editorial"
+        },
+        {
+          "nama": "Awwwards",
+          "url": "https://www.awwwards.com",
+          "catatan": "Situs pemenang penghargaan desain"
+        }
+      ],
+      "galeri": [
+        {
+          "nama": "Dribbble: editorial website",
+          "url": "https://dribbble.com/search/editorial-website"
+        }
+      ],
+      "gambar": [],
+      "cara_bangun": {
+        "monorepo": "next/font (serif + sans), layout kolom; GSAP ScrollTrigger + SplitText untuk reveal, Lenis untuk scroll halus.",
+        "appscript": "Tailwind typography sederhana; GSAP ScrollTrigger dari CDN untuk reveal."
+      },
+      "pustaka": [
+        {
+          "nama": "GSAP showcase",
+          "url": "https://gsap.com/showcase",
+          "catatan": "Animasi scroll dan timeline situs nyata"
+        },
+        {
+          "nama": "Lenis",
+          "url": "https://lenis.darkroom.engineering",
+          "catatan": "Smooth scroll ringan"
+        },
+        {
+          "nama": "Motion",
+          "url": "https://motion.dev",
+          "catatan": "Animasi React (dulu Framer Motion) dan JS biasa"
+        }
+      ]
+    },
+    {
+      "id": "saas-dashboard",
+      "nama": "Dashboard SaaS padat data",
+      "ringkas": "Rapi untuk data banyak: sidebar, tabel, filter, grafik, dan status jelas.",
+      "kata_kunci": [
+        "dashboard",
+        "saas",
+        "admin",
+        "tabel",
+        "laporan",
+        "grafik",
+        "chart",
+        "data",
+        "crm",
+        "erp",
+        "inventaris",
+        "keuangan",
+        "hrm",
+        "manajemen",
+        "klinik"
+      ],
+      "cocok": [
+        "admin panel & back office",
+        "CRM, ERP, HRM, inventaris",
+        "laporan keuangan dan analitik"
+      ],
+      "hindari": [
+        "landing page pemasaran",
+        "aplikasi konsumen sederhana"
+      ],
+      "ciri": [
+        "sidebar navigasi + top bar",
+        "tabel dengan filter, urut, dan paginasi",
+        "kartu KPI di atas",
+        "badge status berwarna",
+        "kepadatan bisa diatur"
+      ],
+      "warna": "Netral + 1 aksen; warna status konsisten (hijau sukses, kuning tunda, merah gagal).",
+      "tipografi": "Sans dengan angka tabular: Inter, Geist; ukuran 13–14px di tabel.",
+      "animasi": "Fungsional saja: skeleton loading, transisi panel 200ms, angka KPI count-up singkat.",
+      "contoh": [
+        {
+          "nama": "Stripe",
+          "url": "https://stripe.com",
+          "catatan": "Standar kerapian data & status"
+        },
+        {
+          "nama": "Linear",
+          "url": "https://linear.app",
+          "catatan": "Tabel dan daftar padat yang tetap tenang"
+        }
+      ],
+      "galeri": [
+        {
+          "nama": "SaaSFrame",
+          "url": "https://www.saasframe.io"
+        },
+        {
+          "nama": "Dribbble: SaaS dashboard",
+          "url": "https://dribbble.com/search/saas-dashboard"
+        }
+      ],
+      "gambar": [],
+      "cara_bangun": {
+        "monorepo": "shadcn/ui Blocks (sidebar, data table) + Tremor/Recharts untuk grafik; skeleton dan transisi panel dengan Motion.",
+        "appscript": "Tailwind + Flowbite (tabel, sidebar, drawer); data dipaginasi di server."
+      },
+      "pustaka": [
+        {
+          "nama": "shadcn/ui Blocks",
+          "url": "https://ui.shadcn.com/blocks",
+          "catatan": "Dashboard, login, sidebar siap pakai"
+        },
+        {
+          "nama": "Tremor",
+          "url": "https://www.tremor.so",
+          "catatan": "Grafik dan komponen dashboard React"
+        },
+        {
+          "nama": "Flowbite",
+          "url": "https://flowbite.com",
+          "catatan": "Komponen Tailwind tanpa React (cocok untuk Apps Script)"
+        }
+      ]
+    },
+    {
+      "id": "mobile-first",
+      "nama": "Mobile-first / rasa aplikasi",
+      "ringkas": "Terasa seperti aplikasi HP: navigasi bawah, kartu penuh lebar, tombol besar.",
+      "kata_kunci": [
+        "mobile",
+        "hp",
+        "android",
+        "ios",
+        "pwa",
+        "aplikasi",
+        "app",
+        "lapangan",
+        "kurir",
+        "ojek",
+        "absensi",
+        "kasir",
+        "santri",
+        "siswa",
+        "orang tua"
+      ],
+      "cocok": [
+        "PWA dan web app yang dipakai di HP",
+        "aplikasi lapangan (kurir, absensi, kasir)",
+        "aplikasi untuk siswa/santri/orang tua"
+      ],
+      "hindari": [
+        "dashboard desktop dengan tabel lebar"
+      ],
+      "ciri": [
+        "bottom navigation 3–5 menu",
+        "tombol aksi utama besar di bawah",
+        "kartu penuh lebar, list dengan swipe",
+        "sheet dari bawah untuk aksi"
+      ],
+      "warna": "Cerah dan jelas di bawah sinar matahari; kontras tinggi.",
+      "tipografi": "Sans 16px minimum untuk isi: Inter, Plus Jakarta Sans.",
+      "animasi": "Transisi halaman slide, sheet naik dari bawah, feedback sentuh 100ms.",
+      "contoh": [
+        {
+          "nama": "Mobbin",
+          "url": "https://mobbin.com",
+          "catatan": "Pustaka layar aplikasi mobile sungguhan"
+        }
+      ],
+      "galeri": [
+        {
+          "nama": "Dribbble: mobile app UI",
+          "url": "https://dribbble.com/search/mobile-app-ui"
+        }
+      ],
+      "gambar": [],
+      "cara_bangun": {
+        "monorepo": "Tailwind mobile-first, bottom nav, Drawer shadcn (vaul); transisi halaman dengan Motion AnimatePresence.",
+        "appscript": "Tailwind + HyperUI; sheet bawah dan feedback sentuh dengan Motion `press`."
+      },
+      "pustaka": [
+        {
+          "nama": "shadcn/ui",
+          "url": "https://ui.shadcn.com",
+          "catatan": "Komponen React + Tailwind yang bisa diubah sendiri"
+        },
+        {
+          "nama": "Motion",
+          "url": "https://motion.dev",
+          "catatan": "Animasi React (dulu Framer Motion) dan JS biasa"
+        },
+        {
+          "nama": "HyperUI",
+          "url": "https://www.hyperui.dev",
+          "catatan": "Potongan HTML Tailwind siap salin"
+        }
+      ]
+    },
+    {
+      "id": "playful",
+      "nama": "Playful & ilustratif",
+      "ringkas": "Ceria dan ramah: ilustrasi, warna cerah, sudut bulat, mikro-animasi menyenangkan.",
+      "kata_kunci": [
+        "playful",
+        "ceria",
+        "anak",
+        "kids",
+        "belajar",
+        "edukasi",
+        "quiz",
+        "kuis",
+        "game",
+        "gamifikasi",
+        "lms",
+        "sekolah",
+        "tpq",
+        "hafalan"
+      ],
+      "cocok": [
+        "aplikasi belajar & LMS",
+        "kuis, hafalan, dan gamifikasi",
+        "produk untuk anak dan keluarga"
+      ],
+      "hindari": [
+        "aplikasi keuangan atau medis yang butuh kesan serius"
+      ],
+      "ciri": [
+        "ilustrasi atau maskot",
+        "radius sangat bulat, tombol 'gemuk'",
+        "warna primer cerah",
+        "progress bar dan lencana pencapaian"
+      ],
+      "warna": "Hijau, kuning, biru cerah; latar putih lembut.",
+      "tipografi": "Sans bulat: Nunito, Baloo 2, Fredoka.",
+      "animasi": "Mikro-animasi hadiah (confetti kecil, bintang), bounce ringan 200–300ms; tetap hormati reduced-motion.",
+      "contoh": [
+        {
+          "nama": "Duolingo",
+          "url": "https://www.duolingo.com",
+          "catatan": "Gamifikasi belajar dengan maskot dan warna cerah"
+        }
+      ],
+      "galeri": [
+        {
+          "nama": "Dribbble: playful UI",
+          "url": "https://dribbble.com/search/playful-ui"
+        }
+      ],
+      "gambar": [],
+      "cara_bangun": {
+        "monorepo": "Tailwind radius besar + font bulat; Motion spring untuk umpan balik; confetti untuk pencapaian.",
+        "appscript": "Tailwind + daisyUI; Motion `spring`/`animate` untuk umpan balik jawaban."
+      },
+      "pustaka": [
+        {
+          "nama": "Motion",
+          "url": "https://motion.dev",
+          "catatan": "Animasi React (dulu Framer Motion) dan JS biasa"
+        },
+        {
+          "nama": "React Bits",
+          "url": "https://reactbits.dev",
+          "catatan": "Teks dan latar beranimasi"
+        },
+        {
+          "nama": "daisyUI",
+          "url": "https://daisyui.com",
+          "catatan": "Komponen Tailwind berbasis class"
+        }
+      ]
+    },
+    {
+      "id": "korporat-tepercaya",
+      "nama": "Korporat & tepercaya",
+      "ringkas": "Tenang dan meyakinkan: struktur rapi, warna biru/hijau, bukti kepercayaan jelas.",
+      "kata_kunci": [
+        "korporat",
+        "corporate",
+        "resmi",
+        "formal",
+        "tepercaya",
+        "trust",
+        "bank",
+        "fintech",
+        "keuangan",
+        "pembayaran",
+        "klinik",
+        "kesehatan",
+        "hukum",
+        "instansi",
+        "koperasi",
+        "yayasan"
+      ],
+      "cocok": [
+        "fintech, pembayaran, koperasi",
+        "klinik dan layanan kesehatan",
+        "instansi, yayasan, firma"
+      ],
+      "hindari": [
+        "produk hiburan atau komunitas kreatif"
+      ],
+      "ciri": [
+        "hero jelas dengan satu ajakan",
+        "logo mitra, testimoni, sertifikasi",
+        "ikon konsisten, foto orang sungguhan",
+        "form singkat dan meyakinkan"
+      ],
+      "warna": "Biru tua atau hijau tua + putih; aksen hangat untuk tombol.",
+      "tipografi": "Sans profesional: Inter, IBM Plex Sans, Source Sans 3.",
+      "animasi": "Sangat halus: fade 200ms, tanpa efek mencolok.",
+      "contoh": [
+        {
+          "nama": "Stripe",
+          "url": "https://stripe.com",
+          "catatan": "Fintech yang tepercaya sekaligus modern"
+        }
+      ],
+      "galeri": [
+        {
+          "nama": "Dribbble: fintech dashboard",
+          "url": "https://dribbble.com/search/fintech-dashboard"
+        },
+        {
+          "nama": "Land-book",
+          "url": "https://land-book.com"
+        },
+        {
+          "nama": "Lapa Ninja",
+          "url": "https://www.lapa.ninja"
+        }
+      ],
+      "gambar": [],
+      "cara_bangun": {
+        "monorepo": "shadcn/ui netral dengan aksen biru/hijau tua; animasi fade halus saja.",
+        "appscript": "Tailwind + Flowbite; transisi CSS halus."
+      },
+      "pustaka": [
+        {
+          "nama": "shadcn/ui",
+          "url": "https://ui.shadcn.com",
+          "catatan": "Komponen React + Tailwind yang bisa diubah sendiri"
+        },
+        {
+          "nama": "Flowbite",
+          "url": "https://flowbite.com",
+          "catatan": "Komponen Tailwind tanpa React (cocok untuk Apps Script)"
+        }
+      ]
+    }
+  ]
+}

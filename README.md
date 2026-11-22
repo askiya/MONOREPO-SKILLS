@@ -81,7 +81,8 @@ pembayaran.
 | `docs/20-operasional-serah-terima/` | Maintenance bulanan, serah terima klien |
 | `templates/` | File siap isi (PRD, SDLC, DESIGN.md, dst) |
 | `prompts/` | Prompt siap tempel per fase |
-| `skills/` | Skill AI agent (format Hermes/Claude) |
+| `skills/` | Skill AI agent (format Hermes/Claude); mulai proyek baru dengan `santriverse-builder`, UI dengan `santriverse-ui-ux`, animasi dengan `santriverse-motion` |
+| `design-references/` | **Katalog referensi UI/UX** untuk tool `hub_referensi` (cara menambah gaya & gambar di README-nya) |
 | `checklists/` | Checklist rilis, keamanan, performa |
 | `kelas/` | Silabus, kuis, checkpoint mentor, latihan per sesi |
 | `examples/` | **Project contoh terisi lengkap** (PRD→TASKS→prompt→hasil) |
