@@ -80,7 +80,9 @@ Contoh dan aturan lengkap: `references/suara-santriverse.md`.
 1. Panggil `hub_referensi` dengan jenis aplikasi, pengguna, dan suasana yang
    diinginkan (contoh: "dashboard kasir toko, dipakai kasir di tablet").
 2. Sampaikan 2–3 gaya teratas dengan alasan, ciri visual, dan **link
-   referensinya** agar member bisa melihat sendiri.
+   referensinya** agar member bisa melihat sendiri. Untuk warna, font, dan bentuk
+   siap pakai, ambil dari 24 gaya di `santriverse-ui-ux`
+   (`references/gaya-tailwind.md`; pratinjau: `templates/galeri-gaya.html`).
 3. Tanyakan pilihan member. Setelah dipilih, tuangkan ke `DESIGN.md`: token
    warna, tipografi, radius, spacing, komponen, dan aturan animasi.
 4. Ikuti `references/ui-ux-animasi.md` untuk standar minimum UI dan animasi.

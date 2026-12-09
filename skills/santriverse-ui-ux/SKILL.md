@@ -1,7 +1,7 @@
 ---
 name: santriverse-ui-ux
-description: "Use when designing or building the UI of a Santriverse monorepo app (Next.js + Tailwind CSS v4 + shadcn/ui): turning the chosen style from hub_referensi into DESIGN.md tokens, setting up the design system, building pages and components with loading/empty/error/success states, dark mode, responsive layout, and accessibility. Pair with santriverse-motion for animation."
-version: 1.0.0
+description: "Use when designing or building the UI of a Santriverse monorepo app (Next.js + Tailwind CSS v4 + shadcn/ui): choosing one of 24 ready-to-use styles or a hub_referensi style and turning it into DESIGN.md tokens, setting up the design system, building pages and components with loading/empty/error/success states, dark mode, responsive layout, and accessibility. Pair with santriverse-motion for animation."
+version: 1.1.0
 author: Santriverse
 license: MIT
 ---
@@ -29,13 +29,16 @@ Jika proyek sudah memakai stack lain, ikuti `ARCHITECTURE.md` proyek.
 
 ## Workflow
 
-1. **Ambil arah desain.** Panggil `hub_referensi` dengan `jenis="monorepo"`,
-   tawarkan 2–3 gaya beserta link, tunggu pilihan member.
+1. **Ambil arah desain.** Kalau member belum punya desain, tawarkan 2–3 dari
+   24 gaya di [references/gaya-tailwind.md](references/gaya-tailwind.md), lalu
+   tunggu pilihannya. Pratinjau semua gaya: `templates/galeri-gaya.html`. Untuk
+   link dan gambar contoh, panggil `hub_referensi` dengan `jenis="monorepo"`.
 2. **Tulis `DESIGN.md`.** Token warna (peran, bukan nama warna), tipografi,
    radius, spacing, bayangan, durasi animasi, komponen inti, dan aturan 4 state
    data. Template: `hub_docs path="monorepo:templates/DESIGN.md"`.
 3. **Pasang sistem desain.** `npx shadcn@latest init`, lalu salin token
-   `DESIGN.md` ke `globals.css` (lihat `references/ui-system.md`). Di monorepo,
+   gaya dan jembatan shadcn ke `globals.css` (lihat
+   `references/gaya-tailwind.md`, atau `references/ui-system.md` untuk gaya lain). Di monorepo,
    taruh komponen bersama di `packages/ui`.
 4. **Bangun layout dulu.** Shell aplikasi (sidebar/top bar atau bottom nav),
    lalu halaman per alur PRD.
@@ -73,4 +76,6 @@ aplikasi, halaman dengan 4 state data, mode gelap, dan bukti uji responsif.
 
 ## Referensi
 
+- `references/gaya-tailwind.md`: 24 gaya siap pakai, token terang dan gelap,
+  jembatan shadcn/ui, susunan, ciri khas, dan format `DESIGN.md`.
 - `references/ui-system.md`: token Tailwind v4, mode gelap, pola halaman.
