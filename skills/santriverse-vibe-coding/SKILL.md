@@ -36,6 +36,9 @@ Aktifkan skill ini ketika project punya `PRD.md`, `SDLC.md`, `DESIGN.md`,
 - Frontend data wajib punya loading, empty, error, success.
 - UI wajib diuji pada 375px dan desktop; kontrol harus berfungsi atau dihapus.
 - Backend wajib validasi input dan authorization di server.
+- Kode API, database, worker, dan deploy wajib memenuhi aturan
+  `santriverse-security-reliability` (query berparameter, timeout, retry
+  dengan backoff, idempotency, rate limit, satu pool koneksi, tanpa N+1).
 - Payment webhook wajib signature verification, amount/reference match,
   idempotency, dan transaksi DB atomik.
 

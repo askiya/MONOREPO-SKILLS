@@ -27,6 +27,10 @@ pertanyaan apakah semua perbaikan diimplementasikan.
 
 - **Apps Script:** skill `apps-script-security` (identitas eksekusi, scope
   OAuth, `doGet`/`doPost`, Script Properties, LockService).
+- **Keandalan & keamanan produksi** (rate limit, timeout, backoff, idempotency,
+  N+1, index, connection pool, race condition, caching, CI/CD, Docker, dll.):
+  skill `santriverse-security-reliability` (Monorepo) atau
+  `apps-script-security-reliability` (Apps Script).
 - **Monorepo:** `monorepo:checklists/keamanan.md`,
   `monorepo:docs/14-keamanan-secret/01-keamanan-secret.md`,
   `monorepo:docs/14-keamanan-secret/02-hardening-aplikasi-web.md`.

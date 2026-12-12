@@ -19,6 +19,8 @@ perkiraan.
 2. Jalankan `git status` dan cek diff target deploy.
 3. Pastikan `.env`, key, token, dump DB, dan file sesi tidak tracked/staged.
 4. Jalankan command repo yang nyata: test, lint, build.
+4a. Jalankan audit `santriverse-security-reliability` untuk kode yang berubah;
+    temuan risiko Tinggi yang `TERBUKTI` memblokir deploy.
 5. Daftar nama environment variable wajib; jangan tampilkan nilainya.
 6. Bila ada migrasi, tentukan backward-compatible atau destructive.
 7. Pastikan backup terbaru dan prosedur rollback tersedia.
@@ -33,6 +35,7 @@ perkiraan.
 [ ] Test lulus
 [ ] Lint lulus
 [ ] Build lulus
+[ ] Audit security & reliability: tanpa temuan Tinggi
 [ ] Environment lengkap
 [ ] Migrasi dinilai aman
 [ ] Backup + rollback siap

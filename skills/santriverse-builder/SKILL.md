@@ -54,7 +54,7 @@ persetujuan member.
 | 2. Desain UI/UX | `hub_referensi` (jenis=appscript), `apps-script-design-research`, `apps-script-ui-ux`, `apps-script-motion` | `hub_referensi` (jenis=monorepo), `santriverse-ui-ux`, `santriverse-motion`, `monorepo:templates/DESIGN.md` |
 | 3. Arsitektur & tugas | `apps-script-architect`, `apps-script-sheets-data-layer` | `monorepo:docs/02-dokumen-perencanaan/04-architecture-md.md`, `05-tasks-md.md` |
 | 4. Build per tugas | `apps-script-web-app`; bila perlu `apps-script-auth` (login & peran), `apps-script-documents` (PDF), `apps-script-notifications` (email/Telegram/WA), automation, integrations, ai-integration | `santriverse-vibe-coding`; UI dan animasi dengan `santriverse-ui-ux` dan `santriverse-motion` |
-| 5. Security | `apps-script-security` | `monorepo:checklists/keamanan.md`, `monorepo:docs/14-keamanan-secret/02-hardening-aplikasi-web.md` |
+| 5. Security | `apps-script-security`, `apps-script-security-reliability` | `santriverse-security-reliability`, `monorepo:checklists/keamanan.md`, `monorepo:docs/14-keamanan-secret/02-hardening-aplikasi-web.md` |
 | 6. Performa & tes | `apps-script-performance`, `apps-script-testing` | `monorepo:docs/08-testing/01-testing-sebelum-deploy.md`, `monorepo:checklists/qa-manual.md` |
 | 7. Deploy | `apps-script-clasp-deployment` | `pre-deploy-gate`, `monorepo:checklists/rilis-produksi.md` |
 
