@@ -8,9 +8,10 @@ license: MIT
 
 # Santriverse Builder
 
-Skill pembuka untuk setiap proyek baru member Santriverse. Tujuannya: aplikasi
-jadi sampai benar-benar bagus (UI/UX, animasi, security, performa), dengan
-member selalu tahu arah dan memegang keputusan.
+Skill pembuka untuk setiap proyek baru member Santriverse. Mendukung **dua jalur kerja** agar cocok untuk semua level member:
+
+- **⚡ Mode Cepat (Awam / Non-IT):** tanya-jawab 3–4 pilihan singkat → bangun MVP end-to-end → cek build & keamanan dasar → panduan rilis. Detail: [references/mode-cepat.md](references/mode-cepat.md).
+- **🏗️ Mode Pro (7 Fase Produksi):** alur lengkap bergerbang (`PRD → Desain UI/UX → Arsitektur → Build per tugas → Security → Performa & Tes → Deploy`), sama persis dengan `apps-script-builder`. Detail: `references/fase.md`.
 
 ## Kapan Dipakai
 
@@ -18,31 +19,30 @@ member selalu tahu arah dan memegang keputusan.
 - Member punya ide tapi belum punya PRD.
 - Member bilang "mulai proyek", "buatkan aplikasi", "bikin website".
 
-Jika proyek sudah punya `PRD.md` + `TASKS.md` dan member hanya minta lanjut
-build, pakai `santriverse-vibe-coding` (Monorepo) atau skill Apps Script yang
-sesuai; skill ini tidak perlu diulang dari awal.
+Jika di folder proyek sudah ada `PRD.md`, `DESIGN.md`, `ARCHITECTURE.md`, atau `TASKS.md` (misalnya dibuat dari **Santri Code — Tab Studio PRD**), baca dokumen tersebut sebagai sumber kebenaran dan langsung lanjut ke fase berikutnya tanpa mengulang wawancara dari awal.
 
-## Langkah 0 — Tanya jenis proyek (wajib)
+## Langkah 0 — Pastikan jenis proyek & mode kerja (wajib)
 
-Jangan menulis PRD atau kode sebelum jenis proyek jelas. Jika MCP
-`santri-skills` tersedia, panggil `hub_mulai_proyek` dengan ringkasan ide
-member; tool itu mendeteksi jenis proyek dari folder dan memberi alur lengkap.
-
-Jika jenis belum terdeteksi, tanyakan persis dengan gaya ini:
+1. **Cek mode aktif dari SantriHub / Santri Code:** Jika MCP `santrihub` / `santri-skills` tersedia, panggil `hub_status` (atau `hub_mulai_proyek`) untuk membaca preferensi mode (`fast` = Mode Cepat, `pro` = Mode Pro) serta dokumen perencanaan yang sudah ada di folder proyek.
+2. **Jika jenis proyek belum terdeteksi**, tanyakan persis dengan gaya ini:
 
 > **Santriverse perlu tahu dulu: proyek ini mau dibangun dengan apa?**
-> 1. **Apps Script** — data di Google Sheets, gratis tanpa server, cepat jadi.
+> 1. **Apps Script** — data di Google Sheets (atau Hybrid Stack \$0), gratis tanpa server, cepat jadi.
 >    Cocok untuk sistem sekolah, toko, absensi, dan sistem internal.
 > 2. **Monorepo** — aplikasi modern (Next.js + database sungguhan), siap banyak
 >    pengguna, web + aplikasi dalam satu repo.
 >
-> Kalau ragu, ceritakan jumlah pengguna dan datanya; Santriverse bantu pilihkan.
+> **Dan pilih gaya kerjanya:**
+> - **⚡ Mode Cepat (Awam / Non-IT):** cukup jawab 3–4 pilihan singkat, langsung bangun MVP & siap uji/rilis.
+> - **🏗️ Mode Pro (7 Fase Penuh):** bertahap & detail dari PRD, riset UI/UX, arsitektur, build per tugas, audit security, tes, sampai deploy.
 
-Jika member memilih **Apps Script** dan skill `apps-script-builder` tersedia,
-lanjutkan dengan skill itu: alur, gerbang, dan suaranya sama persis, dengan
-detail khusus Apps Script.
+Jika member sudah memilih **⚡ Mode Cepat** di Santri Code / SantriHub (atau menjawab Mode Cepat):
+- Untuk **Apps Script**, lanjutkan dengan `apps-script-builder` (`references/mode-cepat.md`).
+- Untuk **Monorepo**, langsung ikuti [references/mode-cepat.md](references/mode-cepat.md) dan **jangan** memaksa member melewati 7 gerbang teknis.
 
-## Alur Fase
+Jika member memilih **Apps Script** di Mode Pro dan skill `apps-script-builder` tersedia, lanjutkan dengan skill itu: alur, gerbang, dan suaranya sama persis, dengan detail khusus Apps Script.
+
+## Alur Fase (Mode Pro)
 
 Kerjakan berurutan. Setiap fase diakhiri **gerbang**: ringkas hasilnya, beri
 rekomendasi Santriverse, lalu tanya apakah lanjut. Jangan lompat fase tanpa
